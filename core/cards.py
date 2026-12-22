@@ -488,17 +488,17 @@ class CardRenderer:
             score = f"（{report.rating.score:.2f}x）" if report.rating.score is not None else ""
             text(
                 draw,
-                (M + 38, 250),
+                (M + 180, 270),
                 f"表现评分 {report.rating.grade}{score} · {report.rating.message}",
-                14,
+                16,
                 GOLD,
                 True,
             )
         elif report.rating_note:
-            text(draw, (M + 38, 250), report.rating_note, 13, (200, 203, 212))
+            text(draw, (M + 180, 272), report.rating_note, 13, (200, 203, 212))
         elif active_tab in (1, 2, 3):
             page_label = {1: "历史对局", 2: "实验体统计", 3: "皮肤统计"}[active_tab]
-            text(draw, (M + 38, 250), f"DAK.GG · {page_label}", 13, (200, 203, 212))
+            text(draw, (M + 180, 272), f"DAK.GG · {page_label}", 13, (200, 203, 212))
 
         # 标签栏
         rounded(draw, (M, 312, W - M, tab_bottom), 0, WHITE)
